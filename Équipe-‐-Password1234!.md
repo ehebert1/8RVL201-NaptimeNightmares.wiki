@@ -1,6 +1,6 @@
 ## Jordan Belanger - BELJ20119709
 
-## Maxime Painchaud
+## Maxime Painchaud - PAIM26070204
 
 ## Éric Hébert - HEBE07109909
 
