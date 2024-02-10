@@ -69,3 +69,23 @@ Escape Simulator
 - Notre jeu sera en VR. 
 - Notre jeu sera un jeu solo seulement. 
 - Nous ne laisserons pas la communauté faire leur propre niveau dans l’immédiat. 
+
+## Les attendus intermédiaires (estimation) pour la version alpha (session 9, le 11 mars 2024) 
+
+Un Jeu VR jouable ou on peut interagir avec quelques objets et ou on peut entrer des chiffres sur le clavier à côté de la porte pour pouvoir sortir de la classe. 
+
+## Les attendus intermédiaires (estimation) pour la version bêta (session 12, le 8 avril 2024) 
+
+Une Boucle de jeux jouable avec un niveau fini et 2 à 3 puzzles pour pouvoir débloquer la porte. 
+
+## Les potentielles difficultés que vous allez rencontrer et les plans alternatifs 
+
+Développement et interaction en VR. 
+
+## Motivation, pourquoi avoir choisi ce projet-là ? 
+ 
+Lorsque nous cherchions une idée, nous avons tous trouvé l’idée intéressante et réalisable à l’intérieur du cours. 
+
+## Que souhaitez-vous ou pensez-vous apprendre avec ce projet ? 
+
+Nous souhaitons apprendre à développer en Réalité virtuel et apprendre ses difficultés et ses complications. 
