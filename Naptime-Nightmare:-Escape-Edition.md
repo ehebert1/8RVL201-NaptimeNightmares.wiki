@@ -38,3 +38,34 @@ Niveau de compétence : familier avec les nouvelles technologies et les interfac
 - Équilibre travail-vie personnelle 
 - Lecture 
 Niveau de compétence : aucune compétence/expérience en informatique spatiale 
+
+
+## Projet similaire 1  
+
+### Nom  
+
+I Expect You To Die (1 & 2 & 3) 
+
+### Faire ressortir une ressemblance (inspiration) 
+
+- Nous devons aussi résoudre des énigmes. 
+- On a tous les deux des thèmes dans nos salles. 
+
+### Faire ressortir une différence 
+- Leur niveau de difficulté de leur énigme est beaucoup plus élevé que le nôtre. 
+- Il n’y aura pas de narration audio dans le nôtre. 
+
+## Projet similaire 2 
+
+### Nom 
+
+Escape Simulator 
+
+### Faire ressortir une ressemblance (inspiration) 
+- Dans les deux jeux, nous devons résoudre des énigmes. 
+- On a tous les deux des thèmes dans nos salles. 
+
+### Faire ressortir une différence 
+- Notre jeu sera en VR. 
+- Notre jeu sera un jeu solo seulement. 
+- Nous ne laisserons pas la communauté faire leur propre niveau dans l’immédiat. 
