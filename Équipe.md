@@ -1,5 +1,3 @@
-# Équipe
-
 ## Jordan Belanger
 
 ## Maxime Painchaud
