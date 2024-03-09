@@ -13,3 +13,9 @@ Jordan Belanger
  - 2 années de développement logiciel en industries
  - J'ai aidé à la conception et l'idéalisation du jeu et j'ai implémenté le "_keypad_" à 4 chiffres
  - Pour le futur, je travaillerai probablement sur les futures énigmes ainsi que les implémentations nécessaires au bon déroulement du projet
+
+Éric Hébert
+- 8 années de programmation, DEC en informatique de gestion.
+- 2+ années de développement web en industrie.
+- J'ai aidé à la conception et l'idéalisation du jeu et j'ai implémenté le _pattern lock_
+- Pour le futur, je vais améliorer l'aspect visuel du _pattern lock_ et je vais aider à compléter la boucle de jeu ainsi que l'implémentation des énigmes.
