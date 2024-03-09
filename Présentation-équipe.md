@@ -1,4 +1,9 @@
 David Laprise
 - 5 année de programmations, DEC en informatique, et connaissances avec Unreal et Unity.
-- j'ai aidé la conception et l'idéalisation du jeu et j'ai travailler sur les menus et controller.
+- j'ai aidé la conception et l'idéalisation du jeu et j'ai travaillé sur les menus et controller.
 - Je vais aider a finir les énigmes que nous devrons ajouter.
+
+Maxime Painchaud
+- 5 années de programmation, DEC en sciences informatiques et mathématiques, et connaissances avec Unreal et Unity.
+- J'ai aidé à la conception et l'idéalisation du jeu et j'ai principalement travaillé sur la map du local de classe.
+- Pour le futur, je continuerai à terminer la map (ajouter des textures et ajuster les proportions). Je travaillerai potentiellement sur les futures énigmes.
