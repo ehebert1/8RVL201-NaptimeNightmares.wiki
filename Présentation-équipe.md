@@ -12,4 +12,4 @@ Jordan Belanger
  - 5 années de programmation, DEC en informatique, 
  - 2 années de développement logiciel en industries
  - J'ai aidé à la conception et l'idéalisation du jeu et j'ai implémenté le "_keypad_" à 4 chiffres
- - Pour le futur, je travaillerai probablement sur les futures énigmes
+ - Pour le futur, je travaillerai probablement sur les futures énigmes ainsi que les implémentations nécessaires au bon déroulement du projet
