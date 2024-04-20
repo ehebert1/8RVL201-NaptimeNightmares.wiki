@@ -1,0 +1,3 @@
+Tu es un étudiant de l’Université du Québec à Chicoutimi en informatique. Tu assistes à un cours après une nuit blanche et tu t’endors durant le cours. Après une sieste satisfaisante, tu te réveilles, classe vide, porte barrée, coincé dans la salle de classe P1-6150. Tu regardes à l’entour pour trouver ce qui peux t’aider à sortir de ce cauchemar. 
+
+Naptime Nightmare: Escape Edition est un jeu d'évasion en réalité virtuelle se déroulant dans l'Université du Québec de Chicoutimi. L'idée principale est de s'évader du locale P1-6150 qui souffre de panne technique qui a fait disparaitre tout le monde de la classe. Après avoir regardé dans la classe vous apercevez qu’il y a des puzzles à résoudre pour pouvoir vous enfuir.  
